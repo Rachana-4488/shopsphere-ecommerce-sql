@@ -1,0 +1,3 @@
+-- ShopSphere E-Commerce Sales & Customer Analytics
+-- Window Function Queries
+-- Database: Oracle Database

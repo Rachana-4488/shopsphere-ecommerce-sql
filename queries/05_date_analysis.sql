@@ -1,0 +1,3 @@
+-- ShopSphere E-Commerce Sales & Customer Analytics
+-- Data Analysis Queries
+-- Database: Oracle Database

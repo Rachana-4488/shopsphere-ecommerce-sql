@@ -1,0 +1,3 @@
+-- ShopSphere E-Commerce Sales & Customer Analytics
+-- Advances Aggregation Queries
+-- Database: Oracle Database
